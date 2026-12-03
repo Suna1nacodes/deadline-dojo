@@ -1,0 +1,4 @@
+*.o
+build/
+dojo
+results/*.csv
