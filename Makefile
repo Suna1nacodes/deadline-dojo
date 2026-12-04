@@ -11,3 +11,7 @@ qnx:
 
 clean:
 	rm -rf build
+	test:
+	mkdir -p build
+	gcc $(INC) src/pole.c tests/test_pole.c -o build/test_pole -lm
+	./build/test_pole
