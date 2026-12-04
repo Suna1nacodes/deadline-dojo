@@ -1,3 +1,4 @@
+int pole_fallen(const Pole *p);
 #ifndef POLE_H
 #define POLE_H
 

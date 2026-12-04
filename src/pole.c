@@ -15,3 +15,6 @@ void pole_step(Pole *p, double push, double dt) {
     p->omega += accel * dt;
     p->theta += p->omega * dt;
 }
+int pole_fallen(const Pole *p) {
+    return fabs(p->theta) > 1.0;   /* leaning more than about 57 degrees */
+}
