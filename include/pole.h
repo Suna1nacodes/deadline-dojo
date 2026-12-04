@@ -1,4 +1,3 @@
-int pole_fallen(const Pole *p);
 #ifndef POLE_H
 #define POLE_H
 
@@ -9,5 +8,6 @@ typedef struct {
 
 void pole_init(Pole *p, double start_tilt);
 void pole_step(Pole *p, double push, double dt);
+int pole_fallen(const Pole *p);
 
 #endif
