@@ -1,4 +1,4 @@
-SRC = src/pole.c
+SRC = src/pole.c src/pid.c
 INC = -Iinclude
 
 host:
