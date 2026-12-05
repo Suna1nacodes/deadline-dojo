@@ -13,6 +13,8 @@ test:
 	mkdir -p build
 	gcc $(INC) src/pole.c tests/test_pole.c -o build/test_pole -lm
 	./build/test_pole
+	gcc $(INC) src/pole.c src/pid.c tests/test_pid.c -o build/test_pid -lm
+	./build/test_pid
 
 clean:
 	rm -rf build
