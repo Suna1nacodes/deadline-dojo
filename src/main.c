@@ -16,7 +16,7 @@ int main(int argc, char **argv) {
     pole_init(&p, tilt);
 
     Pid c;
-    pid_init(&c, 60.0, 0.0, 0.0, 200.0);   /* the brain: kp=60 */
+    pid_init(&c, 60.0, 0.0, 10.0, 200.0);  /* the brain: kp=60, kd=10 */
 
     double dt = 0.001;            /* each step is 1 millisecond */
 
